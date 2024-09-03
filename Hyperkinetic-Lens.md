@@ -1,13 +1,11 @@
-# **Hyperkinetic Lens**  
-![]()  
+# Hyperkinetic Lens
 
-**Vanilla EMC = **  
-
-### Crafting Recipe  
 ![]()
 
-### What it does  
+**Vanilla EMC = **
 
-####**Picture Key**  
-** ** -  
-![]()  
+## Crafting Recipe
+
+![]()
+
+## What it does

@@ -1,12 +1,15 @@
-# **Energy Collector MK1**  
+# Energy Collector MK1
+
 <img src="https://i.imgur.com/Wcnynr4.png" height="200" width="200">
 
-**Vanilla EMC = 82,953**  
+**Vanilla EMC = 82,953**
 
-### Crafting Recipe  
+## Crafting Recipe
+
 ![](https://i.imgur.com/9bYAh3g.png)
 
-### What it does  
+## What it does
+
 You wonder if there is a way to harness the most prevalent and constant energy in this world - light.
 After several weeks of tinkering and lots of trips into that dreaded underworld for the glowing dust, you manage to throw a contraption together. It seems to **generate about 4 EMC per second when given strong light, and about 0.25 EMC less per second** as the light deteriorates. This light has no need to be natural - you find [pumpkin-based lighting](http://minecraft.gamepedia.com/Jack_O_Lantern) as capable as the sun. Since you have worked a furnace into the devices, you find that the EMC is infused into specific items placed in the input slots, transmuting them into higher-powered materials by collecting the EMC value difference through light energy. It **holds about 10000 EMC**.
 
@@ -32,41 +35,48 @@ The device also seems capable of focusing EMC into the powerful Klein Stars, whe
 * Aeternalis Fuel Block
 </details>
 
-#### **Picture Key**  
-<details><summary>Energy Collector GUI</summary>  
+#### Picture Key
 
-**Left Slots** - EMC fuel storage. MK1: 8, MK2: 12, MK3: 16  
-**Right Bottom Slot** - Current fuel to upgrade or charging Klein Star.  
-**Right Middle Slot** - Fuel lock. (Nothing will go past this level)   
-**Right Top Slot** - Fuel output.  
-**Sun Icon** - Current light level.  
-**Arrow Up** - Current progress to next fuel.  
-**Top Blue Bar** - How full the internal buffer is.  
-**Bottom Blue Bar** - How full the Klein Star is.  
-**Top Number** - Currently held EMC.  
-**Bottom Number** - Current Klein Star charge. (Only visible if a Klein Star is charging.)  
-![](https://i.imgur.com/gDf2XeG.png)  
-</details>  
+<details><summary>Energy Collector GUI</summary>
 
-# **Energy Collector MK2**  
+**Left Slots** - EMC fuel storage. MK1: 8, MK2: 12, MK3: 16
+**Right Bottom Slot** - Current fuel to upgrade or charging Klein Star.
+**Right Middle Slot** - Fuel lock. (Nothing will go past this level)
+**Right Top Slot** - Fuel output.
+**Sun Icon** - Current light level.
+**Arrow Up** - Current progress to next fuel.
+**Top Blue Bar** - How full the internal buffer is.
+**Bottom Blue Bar** - How full the Klein Star is.
+**Top Number** - Currently held EMC.
+**Bottom Number** - Current Klein Star charge. (Only visible if a Klein Star is charging.)
+![](https://i.imgur.com/gDf2XeG.png)
+</details>
+
+# Energy Collector MK2
+
 <img src="https://i.imgur.com/NjFxOmk.png" height="200" width="200">
 
-**Vanilla EMC = 232,969**  
+**Vanilla EMC = 232,969**
 
-### Crafting Recipe  
+## Crafting Recipe
+
 ![](https://i.imgur.com/t7PQGCV.png)
 
-### What it does  
+## What it does
+
 Working a piece of dark matter into the reception plane and adding more hellish glowstone dust seem to improve the efficiency of the machine. It now **generates at 12 EMC per second at maximum speed, deteriorating at 0.75 EMC per light level lost. It holds 30,000 EMC.** The glowstone has also expanded the container, allowing for more storage space.
 
 
-# **Energy Collector MK3**  
+# Energy Collector MK3
+
 <img src="https://i.imgur.com/c1ks7wb.png" height="200" width="200">
 
-**Vanilla EMC = 710,665**  
+**Vanilla EMC = 710,665**
 
-### Crafting Recipe  
+## Crafting Recipe
+
 ![](https://i.imgur.com/BjYrs18.png)
 
-### What it does  
+## What it does
+
 Working a piece of fiery red matter into the reception plane and adding even more hellish glowstone dust seem to further improve the efficiency of the machine. It now **generates at 40 EMC per second at maximum speed, deteriorating at 2.5 EMC per light level lost. It holds 60,000 EMC.** The glowstone has also expanded the container, allowing for more storage space.

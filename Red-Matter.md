@@ -1,13 +1,11 @@
-# **Red Matter**  
-![]()  
+# Red Matter
 
-**Vanilla EMC = 466,944**  
-
-### Crafting Recipe  
 ![]()
 
-### What it does  
+**Vanilla EMC = 466,944**
 
-####**Picture Key**  
-** ** -  
-![]()  
+## Crafting Recipe
+
+![]()
+
+## What it does

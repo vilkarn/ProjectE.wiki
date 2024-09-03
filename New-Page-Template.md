@@ -2,16 +2,16 @@
 
 Copy-paste template below from edit mode.
 
-# ** **  
-![]()  
+```md
+# Page Title
 
-**Vanilla EMC = **  
+<!-- Image of item -->
 
-### Crafting Recipe  
-![]()
+**Vanilla EMC = 123,456**
 
-### What it does  
+## Crafting Recipe
 
-#### **Picture Key**  
-** ** -  
-![]()  
+<!-- Image or table of the receipe for the item if applicable -->
+
+## What it does
+```

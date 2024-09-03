@@ -1,14 +1,15 @@
-# **Philosopher's Stone**
+# Philosopher's Stone
+
 
 ![Image](http://i.imgur.com/CZJSzVe.png)
 
 **Vanilla EMC = 9,984**
 
-### Crafting
+## Crafting
 
 ![Recipe](http://i.imgur.com/WcCSPPx.png)
 
-### What it does
+## What it does
 
 Mixing glowstone dust and redstone dust around a diamond has created the legendary Philosopher's Stone, the gateway to alchemy itself. Through crafting with the Philosopher's Stone (**press C**), you have discovered that the intense heat created when crafting can allow you to smelt 7 dusts or ores with a catalyst (namely charcoal or coal).
 
