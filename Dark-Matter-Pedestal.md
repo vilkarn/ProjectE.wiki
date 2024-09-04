@@ -25,6 +25,7 @@
 ## What it does
 
 The pedestal serves as a powerful conduit for magical power. Items can use the dark and red matter infused within the pedestal to perform their function even without the presence of a powerful alchemist.
+
 To begin, place the Pedestal down and right click it while crouching. This will show the one sole inventory slot of the Pedestal. Place your chosen power item inside, then activate the Pedestal by right clicking it. The effects for most items (if not all) placed into the pedestal are applied in a 10x9x10 area centered around the pedestal asymmetrically.
 
 Item                         | Function (Cooldowns configurable)
