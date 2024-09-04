@@ -26,4 +26,4 @@
 
 ## What it does
 
-Binding a set of [bows](https://minecraft.wiki/w/Bow) and [feathers](https://minecraft.wiki/w/Feather) to an [[Iron Band]] using the awesome power of [[Dark Matter]] creates a ring that will send single target seeking arrows (right click) or a whole bundle (left click) at your foes.  This consumes EMC that can be pulled from a [[Klien Star]] or using items in your inventory.
+Binding a set of [bows](https://minecraft.wiki/w/Bow) and [feathers](https://minecraft.wiki/w/Feather) to an [[Iron Band]] using the awesome power of [[Dark Matter]] creates a ring that will send single target seeking arrows (right click) or a whole bundle (left click) at your foes.  This consumes EMC that can be pulled from a [[Klein Star]] or using items in your inventory.
