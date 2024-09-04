@@ -1,8 +1,8 @@
-Item | Name | EMC<br />Value | Burn time<br />(ticks) | Items Smelted <br />(Vanilla Furnace)
------|------|----------:|------------------:|-------------------------------:
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/alchemical_coal.png?raw=true" /> | Alchemical Coal  |       512 |              6400 |                        32 items
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" />          | Mobius Fuel               |      2048 |             25600 |                       128 items
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" />      | Aeternalis Fuel       |      8192 |            102400 |                       512 items
+Item | Name | Vanilla<br />EMC | Burn time<br />(sec\|ticks)
+-----|------|----:|------------------------------:
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/alchemical_coal.png?raw=true" /> | Alchemical Coal |   512 |   320<br/>  6,400
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" />          | Mobius Fuel     | 2,048 | 1,280<br/> 25,600
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" />      | Aeternalis Fuel | 8,192 | 5,120<br/>102,400
 
 ## Crafting Recipe
 
