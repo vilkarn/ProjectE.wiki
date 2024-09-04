@@ -34,7 +34,7 @@ Item                         | Function (Cooldowns configurable)
 [[Body Stone]]               | Restores nearby players' hunger
 [[Evertide Amulet]]          | Keeps the world constantly raining
 [[Harvest Goddess Band]]     | Grows and harvests nearby crops
-[[Ignition]]                 | Occasionally, sets nearby mobs on fire
+[[Ring of Ignition]]         | Occasionally, sets nearby mobs on fire
 [[Life Stone]]               | Restores nearby players' health and hunger
 [[Soul Stone]]               | Restores nearby players' health
 [[Swiftwolf's Rending Gale]] | Occasionally, shoots lightning at nearby mobs
