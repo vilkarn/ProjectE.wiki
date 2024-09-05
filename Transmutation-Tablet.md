@@ -1,4 +1,4 @@
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/blocks/transmutation_stone/top.png?raw=true" />
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/transmute_tablet.png?raw=true" />
 
 **Vanilla EMC = 2,228,488**
 
