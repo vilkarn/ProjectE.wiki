@@ -2,7 +2,7 @@
 
 Still under construction, mind the dust!
 
-Contributors welcome (**Please read** the [Contributor Guidelines](https://github.com/sinkillerj/ProjectE/wiki/Contributor-Guidelines)!)
+Contributors welcome (**Please read** the [[Contributor Guidelines]]!)
 
 ### Welcome to ProjectE
 
