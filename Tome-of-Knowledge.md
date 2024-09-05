@@ -13,7 +13,7 @@
 </tr>
 <tr>
 <td><a href="Klien-Star"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png?raw=true" alt="Klein Star Omega" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Book"><img src="https://minecraft.wiki/images/Invicon_Book.png?243d1" alt="Book" width=32 /></a></a></td>
+<td><a href="https://minecraft.wiki/w/Book"><img src="https://minecraft.wiki/images/Invicon_Book.png?243d1" alt="Book" width=32 /></a></td>
 <td><a href="Klien-Star"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png?raw=true" alt="Klein Star Omega" width=32 /></a></td>
 </tr>
 <tr>
