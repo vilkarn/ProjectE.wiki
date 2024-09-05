@@ -25,4 +25,4 @@
 
 ## What it does
 
-Combining the explosive power of [TNT](https://minecraft.wiki/w/TNT) with [[Mobius Fuel|Alchemical Fuels]] creates an etherial explosion that alchemists can use to quickly and safely collect the materials in the blast radius without fear of daming the materials or themselves.
+Combining the explosive power of [TNT](https://minecraft.wiki/w/TNT) with [[Mobius Fuel|Alchemical Fuels]] creates an ethereal explosion that alchemists can use to quickly and safely collect the materials in the blast radius without fear of damaging the materials or themselves.
