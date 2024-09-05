@@ -1,11 +1,11 @@
 ![](http://i.gyazo.com/4c45b7b747d99a8ae132f1a90e05b432.png)
 <table>
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_on.png?raw=true" alt="Body Stone On" width=64 /></td>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_on.png?raw=true" alt="Body Stone On" width=48 /></td>
 <td>Actived Body Stone</td>
 </tr>
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_off.png?raw=true" alt="Body Stone Off" width=64 /></td>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_off.png?raw=true" alt="Body Stone Off" width=48 /></td>
 <td>Disabled Body Stone</td>
 </tr>
 </table>
