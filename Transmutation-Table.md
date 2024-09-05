@@ -14,11 +14,12 @@ Combining stone and obsidian with the [[Philosopher's Stone]] creates a worktabl
 
 <details><summary>Transmutation Table GUI</summary>
 
-**EMC** - Currently stored EMC. You can only store 1,073,741,824 EMC.
-**Left Slots** - These are used for teaching the table items or charging Klein stars.
-**Right Outer Ring** - Shows the items that can be made from the EMC in the table.
-**Right Inner Ring** - Shows the fuels that can be made from the EMC in the table.
-**Right Center Slot** - Locks the highest EMC value shown to whatever item is placed in the slot.
-**Fire Slot** - Burns the item put here into EMC. It also teaches the table the item if it has not been learned yet. You can use Shift+Click to put items in here faster.
+* **EMC** - EMC bound to the alchemist.
+* **Left Slots** - These are used for teaching the table items or charging Klein stars.
+* **Right Outer Ring** - Shows the items that can be made from the EMC in the table.
+* **Right Inner Ring** - Shows the fuels that can be made from the EMC in the table.
+* **Right Center Slot** - Locks the highest EMC value shown to whatever item is placed in the slot.
+* **Fire Slot** - Burns the item put here into EMC. It binds the item to the alchemist. You can use Shift+Click to put items in here faster.
+* **Text Box** - Search for known matching items.
 
 <img src="https://i.imgur.com/poqaA2J.png"></details>
