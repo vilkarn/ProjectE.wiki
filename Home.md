@@ -4,7 +4,7 @@ Still under construction, mind the dust!
 
 Contributors welcome (**Please read** the [[Contributor Guidelines]]!)
 
-### Welcome to ProjectE
+## Welcome to ProjectE
 
 Congratulations on embarking on your new journey, Minecrafter! Perhaps you are weary of performing the same grindy tasks over and over every day in your world, or you simply desire more power for ... purposes, or you'd simply like the utility and art of magic at your disposal. Whatever it is, alchemy is sure to fit your needs.
 
@@ -19,6 +19,7 @@ Though many in the world above believe that the true art of alchemy, the knowled
 Now we step into the light. The eyes of the world are upon us once more. How will the alchemists be accepted this time? ...
 
 With our hardest work, our team:
+
 * SinkillerJ
 * Blubberblub
 * Kolatra
@@ -29,4 +30,4 @@ do impart upon you, fellow crafter, our most extensive knowledge of the alchemic
 
 We present ...
 
-![](https://raw.githubusercontent.com/sinkillerj/ProjectE/master/src/main/resources/assets/projecte/logo.png)
+![Project-E Logo](https://raw.githubusercontent.com/sinkillerj/ProjectE/master/src/main/resources/assets/projecte/logo.png)
