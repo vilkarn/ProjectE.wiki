@@ -43,6 +43,8 @@
 * [[Life Stone]]
 * [[Mercurial Eye]]
 * [[Mind Stone]]
+* [[Nova Cataclysm]]
+* [[Nova Catalyst]]
 * [[Ring of Arcana]]
 * [[Ring of Ignition]]
 * [[Soul Stone]]
