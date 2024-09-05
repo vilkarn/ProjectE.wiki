@@ -9,8 +9,8 @@
 
 ## What it does
 
-By coating an [Alchemical Chest](https://github.com/sinkillerj/ProjectE/wiki/Alchemical-Chest) with jewels and obsidian, you have managed to produce a device that will automatically replicate items given other items, via EMC.
-This first build converts items into EMC one at a time. When enough EMC amasses, the target item is created and placed in the chest. It seems to hungrily pull EMC from [Collectors](https://github.com/sinkillerj/ProjectE/wiki/Energy-Collectors) and [Relays](https://github.com/sinkillerj/ProjectE/wiki/Anti-Matter-Relays) around itself to use in the creation of items.
+By coating an [[Alchemical Chest]] with jewels and obsidian, you have managed to produce a device that will automatically replicate items given other items, via EMC.
+This first build converts items into EMC one at a time. When enough EMC amasses, the target item is created and placed in the chest. It seems to hungrily pull EMC from [[Energy Collectors]] and [[Anti Matter Relays]] around itself to use in the creation of items.
 
 #### Picture Key
 

@@ -10,7 +10,7 @@
 
 ## What it does
 
-Having mastered the conversion of items into other items via transmutation, you seek a more persistent method of EMC creation and storage. After tinkering with the crystals of the rare material diamond, you figure out a way to focus light beams on certain items, melting them down into pure EMC. This block, which you've dubbed the Anti-Matter Relay, can convert items into EMC form. The highly reactive block also strangely pulls and pushes EMC from and to various blocks. Notably, it pulls from [Energy Collectors](https://github.com/sinkillerj/ProjectE/wiki/Energy-Collectors) and can push to [Energy Condensers](https://github.com/sinkillerj/ProjectE/wiki/Energy-Condenser). You've heard rumors of fabled constructs called "Power Flowers" from other alchemists, perhaps this is somehow relevant?
+Having mastered the conversion of items into other items via transmutation, you seek a more persistent method of EMC creation and storage. After tinkering with the crystals of the rare material diamond, you figure out a way to focus light beams on certain items, melting them down into pure EMC. This block, which you've dubbed the Anti-Matter Relay, can convert items into EMC form. The highly reactive block also strangely pulls and pushes EMC from and to various blocks. Notably, it pulls from [[Energy Collectors]] and can push to [[Energy Condensers]]. You've heard rumors of fabled constructs called "Power Flowers" from other alchemists, perhaps this is somehow relevant?
 
 You find that this first prototype you've made can **store about 100,000 EMC and transfer it at about 64 EMC per second**. The vibrations from the Energy seem to give a **1 EMC per second bonus whenever EMC flows**.
 

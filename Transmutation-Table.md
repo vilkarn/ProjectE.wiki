@@ -9,11 +9,11 @@
 ## What it does
 
 
-By using your [Philosopher's Stone](https://github.com/sinkillerj/ProjectE/wiki/Philosopher%27s-Stone) on stone and obsidian, you manage to create a worktable from which you can perform all your transmutations. By placing items into the fire slot on the table, they are burned into EMC, which can then be used to create items from the output slots. However, the table must gain knowledge on how to create these items. The table gains knowledge whenever an item enters any of its slots.
+By using your [[Philosopher's Stone]] on stone and obsidian, you manage to create a worktable from which you can perform all your transmutations. By placing items into the fire slot on the table, they are burned into EMC, which can then be used to create items from the output slots. However, the table must gain knowledge on how to create these items. The table gains knowledge whenever an item enters any of its slots.
 This knowledge is magically tied to the soul of the Alchemist, and thus any transmutation tablet is able to transmute known items, not just the tablet the item was taught to.
 However, as a side effect of this soul-binding, only one Alchemist can use the same transmutation tablet at a given time; others' souls are not recognized by the tablet, and hence cannot bind to it perform transmutations.
 
-There are rumors of a hidden [Alchemical Tome](https://github.com/sinkillerj/ProjectE/wiki/Alchemical-Tome) that will give complete knowledge of all transmutations to the table. This item is extremely rare and powerful...
+There are rumors of a hidden [[Alchemical Tome]] that will give complete knowledge of all transmutations to the table. This item is extremely rare and powerful...
 
 #### Picture Key
 
