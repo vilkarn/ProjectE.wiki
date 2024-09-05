@@ -1,8 +1,8 @@
 Item | Name | Vanilla<br />EMC
 -----|------|----:
-<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/low.png?raw=true" alt="Low Covalence Dust" width=48 /> | Low |   1
-<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png?raw=true" alt="Medium Covalence Dust" width=48 />          | Medium     | 8
-<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png?raw=true" alt="High Covalence Dust" width=48 />      | High | 208
+<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/low.png?raw=true" alt="Low Covalence Dust" width=48 />       | Low Covalence Dust    |   1
+<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png?raw=true" alt="Medium Covalence Dust" width=48 /> | Medium Covalence Dust |   8
+<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png?raw=true" alt="High Covalence Dust" width=48 />     | High Covalence Dust   | 208
 
 ## Crafting Recipes
 
