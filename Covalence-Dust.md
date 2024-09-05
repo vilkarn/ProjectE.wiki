@@ -1,9 +1,8 @@
-<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/low.png?raw=true" alt="Low Covalence Dust" width=48 />
-<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png?raw=true" alt="Medium Covalence Dust" width=48 />
-<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png?raw=true" alt="High Covalence Dust" width=48 />
-
-
-**Vanilla EMC = Low: 1, Medium: 8, High: 208**
+Item | Name | Vanilla<br />EMC
+-----|------|----:
+<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/low.png?raw=true" alt="Low Covalence Dust" width=48 /> | Low |   1
+<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png?raw=true" alt="Medium Covalence Dust" width=48 />          | Medium     | 8
+<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png?raw=true" alt="High Covalence Dust" width=48 />      | High | 208
 
 ## Crafting Recipes
 
@@ -66,5 +65,6 @@
 
 ## What it does
 
-As an alchemist just starting out, you have little to no equipment and/or knowledge. However, by crushing charcoal into cobblestone, you have discovered a low covalence dust, which your research suggests could be useful in making other things. Further experimentation has revealed that crushing redstone and iron together makes medium covalence dust. After some branch mining, you have discovered that diamonds and coal, the greatest and least of all materials, can be crushed together to produce the highest covalence of dust.
+Your journey starts no knowledge of the alchemical properties of materials. You start experiementing with crushing charcoal and cobblestone together. The resulting dust appears to have magical properties. You combine the dust with a stick to form your first magical tool the [[Divining Rod]].
+
 These dusts, aside from their usefulness in the crafting of other alchemical devices, also seem to restore worn tools or armor to their former state. The amount of dust needed to repair the tool of armor varies anywhere from 1 to 7 depending on the type of tool, while the power of dust required roughly corresponds with the base power of the tool material. The precise details are left to the individual alchemist to discover.
