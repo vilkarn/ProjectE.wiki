@@ -1,5 +1,3 @@
-# Watch of Flowing Time
-
 ![]()
 
 **Vanilla EMC = 560,832**

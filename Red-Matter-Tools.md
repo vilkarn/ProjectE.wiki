@@ -1,5 +1,3 @@
-# Red Matter Tools
-
 ![](https://i.imgur.com/ZQFgxJU.png)
 
 **Vanilla EMC Values**

@@ -1,5 +1,3 @@
-# Volcanite Amulet
-
 ![]()
 
 **Vanilla EMC = **

@@ -1,5 +1,3 @@
-# Soul Stone
-
 ![]()
 
 **Vanilla EMC = **

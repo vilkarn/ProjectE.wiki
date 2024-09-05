@@ -1,5 +1,3 @@
-# Dark Matter Armor
-
 ![](https://i.imgur.com/MLGhE4r.png)
 
 **Vanilla EMC Values**

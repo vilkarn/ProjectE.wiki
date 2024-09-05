@@ -1,5 +1,3 @@
-# Talisman of Repair
-
 ![]()
 
 **Vanilla EMC = 490**

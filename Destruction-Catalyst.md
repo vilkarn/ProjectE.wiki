@@ -1,5 +1,3 @@
-# Destruction Catalyst
-
 <img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/destruction_catalyst.png?raw=true" alt="Red Matter" width=48 />
 
 **Vanilla EMC = 14,476**

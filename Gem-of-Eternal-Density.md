@@ -1,5 +1,3 @@
-# Gem of Eternal Density
-
 ![]()
 
 **Vanilla EMC = 319,616**

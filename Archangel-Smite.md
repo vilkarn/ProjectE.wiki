@@ -1,5 +1,3 @@
-# Archangel's Smite
-
 <img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/archangel_smite.png?raw=true" width=48 />
 
 **Vanilla EMC = 280,648**

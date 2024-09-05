@@ -1,5 +1,3 @@
-# Interdiction Torch
-
 <img src="https://i.imgur.com/aXHJ81l.png" height="100" width="100">
 
 **Vanilla EMC = 25,864**

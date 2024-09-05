@@ -1,5 +1,3 @@
-# Body Stone
-
 ![](http://i.gyazo.com/4c45b7b747d99a8ae132f1a90e05b432.png)
 <table>
 <tr>

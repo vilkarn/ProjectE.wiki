@@ -1,5 +1,3 @@
-# Evertide Amulet
-
 ![]()
 
 **Vanilla EMC = **

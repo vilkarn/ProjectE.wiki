@@ -1,5 +1,3 @@
-# Dark Matter
-
 
 <a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=48 /></a>
 

@@ -1,5 +1,3 @@
-# Black Hole Band
-
 <table>
 <tr>
 <td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/black_hole_on.png?raw=true" alt="Black Hole Band On" width="32" /></td>

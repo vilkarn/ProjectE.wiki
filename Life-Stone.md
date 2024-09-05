@@ -1,5 +1,3 @@
-# Life Stone
-
 ![]()
 
 **Vanilla EMC = **

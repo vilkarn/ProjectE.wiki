@@ -1,5 +1,3 @@
-# Catalytic Lens
-
 <img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/catalitic_lens.png?raw=true" alt="Catalytic Lens" width="32" />
 
 **Vanilla EMC = 1,318,510**

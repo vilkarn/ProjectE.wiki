@@ -1,5 +1,3 @@
-# Harvest Goddess Band
-
 ![]()
 
 **Vanilla EMC = **

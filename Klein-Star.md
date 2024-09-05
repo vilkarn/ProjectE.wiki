@@ -1,5 +1,3 @@
-# Klein Star
-
 ![Klein Star](http://i.imgur.com/gG83UNg.png)
 
 **Vanilla EMC = 24,576 **

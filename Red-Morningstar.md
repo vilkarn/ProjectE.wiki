@@ -1,5 +1,3 @@
-# Red Morningstar
-
 <img src="https://i.imgur.com/3io4ZUC.png" height="200" width="200">
 
 **Vanilla EMC = 7,053,312**

@@ -1,5 +1,3 @@
-# Tome of Knowledge
-
 <img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/tome.png?raw=true" alt="Tome of Knowledge" width=48 />
 
 **Vanilla EMC = 50,332,242**<br/>

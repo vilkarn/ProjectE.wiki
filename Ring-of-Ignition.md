@@ -1,5 +1,3 @@
-# Ring of Ignition
-
 ![]()
 
 **Vanilla EMC = **

@@ -1,5 +1,3 @@
-# Iron Band
-
 ![]()
 
 **Vanilla EMC = **

@@ -1,5 +1,3 @@
-# Hyperkinetic Lens
-
 ![]()
 
 **Vanilla EMC = **

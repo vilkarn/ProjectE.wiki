@@ -3,8 +3,6 @@
 Copy-paste template below from edit mode.
 
 ```md
-# Page Title
-
 <!-- Image of item -->
 
 **Vanilla EMC = 123,456**

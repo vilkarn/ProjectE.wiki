@@ -1,5 +1,3 @@
-# Red Matter
-
 ![]()
 
 **Vanilla EMC = 466,944**

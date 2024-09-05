@@ -1,5 +1,3 @@
-# Alchemical Chest
-
 <img src="https://i.imgur.com/3OGBBLz.png" width="200" height="200">
 
 **Vanilla EMC = 8,986**

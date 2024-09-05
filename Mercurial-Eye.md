@@ -1,5 +1,3 @@
-# Mercurial Eye
-
 ![]()
 
 **Vanilla EMC = 475,584

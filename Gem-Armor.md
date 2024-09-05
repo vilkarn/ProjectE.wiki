@@ -1,5 +1,3 @@
-# Gem Armor
-
 ![](https://i.imgur.com/1jtQQMP.png)
 
 **Vanilla EMC Values**

@@ -1,5 +1,3 @@
-# Red Matter Armor
-
 ![](https://i.imgur.com/ijIcH2y.png)
 
 **Vanilla EMC Values**

@@ -1,5 +1,3 @@
-# Dark Matter Tools
-
 ![](https://i.imgur.com/PPD3Ncv.png)
 
 **Vanilla EMC Values**

@@ -1,5 +1,3 @@
-# Alchemical Fuel Blocks
-
 ![](http://i.gyazo.com/45e26c9662046caf9ddba9f13ed4f3cb.png)
 
 ## Crafting recipes

@@ -1,5 +1,3 @@
-# Zero Ring
-
 ![]()
 
 **Vanilla EMC = **

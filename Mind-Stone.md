@@ -1,5 +1,3 @@
-# Mind Stone
-
 ![]()
 
 **Vanilla EMC = **

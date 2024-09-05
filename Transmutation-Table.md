@@ -1,5 +1,3 @@
-# Transmutation Table
-
 <img src="https://i.imgur.com/AEcNJ4U.png" height="200" width="200">
 
 **Vanilla EMC = 260**

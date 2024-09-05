@@ -1,5 +1,3 @@
-# Contributor Guidelines
-
 ## Wiki Contributors
 
 * williewillus - Head of Lore

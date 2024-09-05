@@ -1,5 +1,3 @@
-# Swiftwolf's Rending Gale
-
 Swiftwolf's Rending Gale or SWRG for short is a ring that harnesses the powers of Aeolus in the gem fused with dark matter. Certain actions will activate special abilities of the spirit.
 
 

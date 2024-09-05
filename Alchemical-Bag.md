@@ -1,5 +1,3 @@
-# Alchemical Bag
-
 <img src="https://i.imgur.com/WFrSI74.gif" width="100" height="100">
 
 **Vanilla EMC = 9850 (varies based on dye color)**

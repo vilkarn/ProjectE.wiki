@@ -1,5 +1,3 @@
-# Philosopher's Stone
-
 
 ![Image](http://i.imgur.com/CZJSzVe.png)
 
