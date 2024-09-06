@@ -1,10 +1,10 @@
 <table>
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_on.png?raw=true" alt="Body Stone On" width=48 /></td>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_on.png?raw=true" alt="Activated Body Stone" width=48 /></td>
 <td>Activated Body Stone</td>
 </tr>
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_off.png?raw=true" alt="Body Stone Off" width=48 /></td>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_off.png?raw=true" alt="Disabled Body Stone" width=48 /></td>
 <td>Disabled Body Stone</td>
 </tr>
 </table>
