@@ -26,4 +26,4 @@
 
 ## What it does
 
-Fusing lava with dark matter produces an amulet that will let the alchemist generate lava at will. The lava within can be used to fill cauldrons and other blocks (right click).  It can even be used over great distances by firing a lava source block that attaches to the first object it meets (press R to fire).
+Fusing lava with [[Dark Matter]] produces an amulet that will let the alchemist generate lava at will. The lava within can be used to fill cauldrons and other blocks (right click).  It can even be used over great distances by firing a lava source block that attaches to the first object it meets (press R to fire).
