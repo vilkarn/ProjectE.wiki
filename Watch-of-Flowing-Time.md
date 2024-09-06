@@ -33,4 +33,4 @@
 
 ## What it does
 
-Fusing some dark matter to a watch allows you to affect the flow of time in an area! It can turn night into day or vice versa. When activated or combined with a pedestal it will speed up machines and slow down mobs.
+Fusing some dark matter to a watch allows you to affect the flow of time in an area! It can turn night into day or vice versa. When activated or combined with a [[Dark Matter Pedestal]] it will speed up machines and slow down mobs.
