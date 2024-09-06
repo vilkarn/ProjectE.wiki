@@ -11,7 +11,7 @@
 * [[Energy Condenser]]
 * [[Antimatter Relay|Anti Matter Relays]]
 * [[Alchemical Fuels]] ([[Blocks|Alchemical Fuel Blocks]])
-* [[Tome of Knowledge]] (formerly [[Alchemical Tome]])
+* [[Tome of Knowledge]]
 
 #### Utility
 * [[Alchemical Chest]]
