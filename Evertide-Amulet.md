@@ -26,6 +26,6 @@
 
 ## What it does
 
-Fuzing water with dark matter produces an amulet that will let the alchemist master water itself. No longer fearing the water and able to even travel on top of it this new found power opens new realms of exploration. The condensed water within can be used to fill cauldrons and other blocks (right click).  It can even be used over great distances by firing a water source block that attaches to the first object it meets (press R to fire).
+Fusing water with dark matter produces an amulet that will let the alchemist master water itself. No longer fearing the water and able to even travel on top of it this new found power opens new realms of exploration. The condensed water within can be used to fill cauldrons and other blocks (right click).  It can even be used over great distances by firing a water source block that attaches to the first object it meets (press R to fire).
 
 *Does not work in the nether*
