@@ -1,9 +1,29 @@
-![]()
+<img width=48 alt="Volcanite Amulet" src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/volcanite_amulet.png?raw=true" />
 
-**Vanilla EMC = **
+**Vanilla EMC = 416,176**
 
 ## Crafting Recipe
 
-![](http://i430.photobucket.com/albums/qq28/hyakuseiya/Volcanite%20Amulet_zpsk0drexmd.png)
+<table>
+<tr>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
+</tr>
+<tr>
+<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
+<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
+<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
+</tr>
+<tr>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
+</tr>
+</table>
+
+*Does not consume the buckets*
 
 ## What it does
+
+Fusing lava with dark matter produces an amulet that will let the alchemist generate lava at will. The lava within can be used to fill cauldrons and other blocks (right click).  It can even be used over great distances by firing a lava source block that attaches to the first object it meets (press R to fire).
