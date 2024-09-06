@@ -2,7 +2,7 @@
 <table>
 <tr>
 <td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_on.png?raw=true" alt="Body Stone On" width=48 /></td>
-<td>Actived Body Stone</td>
+<td>Activated Body Stone</td>
 </tr>
 <tr>
 <td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_off.png?raw=true" alt="Body Stone Off" width=48 /></td>

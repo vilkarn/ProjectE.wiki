@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dense_gem_on.png?raw=true" alt="Black Hole Band On" width=48 /></td>
-<td>Actived Gem of Eternal Density</td>
+<td>Activated Gem of Eternal Density</td>
 </tr>
 <tr>
 <td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dense_gem_off.png?raw=true" alt="Black Hole Band Off" width=48 /></td>
