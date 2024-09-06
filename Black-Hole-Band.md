@@ -1,10 +1,10 @@
 <table>
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/black_hole_on.png?raw=true" alt="Black Hole Band On" width=48 /></td>
+<td><img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/black_hole_on.png?raw=true" alt="Activated Black Hole Band" /></td>
 <td>Activated Black Hole Band</td>
 </tr>
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/black_hole_off.png?raw=true" alt="Black Hole Band Off" width=48 /></td>
+<td><img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/black_hole_off.png?raw=true" alt="Disabled Black Hole Band" /></td>
 <td>Disabled Black Hole Band</td>
 </tr>
 </table>
