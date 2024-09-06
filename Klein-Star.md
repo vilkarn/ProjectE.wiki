@@ -1,11 +1,11 @@
 Item | Name | Vanilla EMC | Stores up to (EMC)
 -----|------|------------:|------------------:
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" /> | Klein Star Ein    |     24,576 |     50,000
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" /> | Klein Star Zwei   |     98,304 |    200,000
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" /> | Klein Star Drei   |    393,216 |    800,000
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" /> | Klein Star Vier   |  1,572,864 |  3,200,000
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" /> | Klein Star Sphere |  6,291,456 | 12,800,000
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png?raw=true" /> | Klein Star Omega  | 25,165,824 | 51,200,000
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" alt="Klein Star Ein"/>    | Klein Star Ein    |     24,576 |     50,000
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" alt="Klein Star Zwei"/>   | Klein Star Zwei   |     98,304 |    200,000
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" alt="Klein Star Drei"/>   | Klein Star Drei   |    393,216 |    800,000
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" alt="Klein Star Vier"/>   | Klein Star Vier   |  1,572,864 |  3,200,000
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" alt="Klein Star Sphere"/> | Klein Star Sphere |  6,291,456 | 12,800,000
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png?raw=true" alt="Klein Star Omega"/>  | Klein Star Omega  | 25,165,824 | 51,200,000
 
 ### Crafting Recipes
 
