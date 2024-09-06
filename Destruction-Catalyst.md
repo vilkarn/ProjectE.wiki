@@ -1,4 +1,4 @@
-<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/destruction_catalyst.png?raw=true" alt="Red Matter" width=48 />
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/destruction_catalyst.png?raw=true" alt="Red Matter" />
 
 **Vanilla EMC = 14,476**
 
@@ -24,4 +24,4 @@
 
 ## What it does
 
-  Ah Magic. This recipe was salvaged deep within a mine befitting of it's use. The Mobius fuel will create such energy that it will melt 3x3 blocks in front of you. You can charge it so that it will melt farther but this will come at a cost of extra fuel in your inventory.
+Ah Magic. This recipe was salvaged deep within a mine befitting of it's use. The Mobius fuel will create such energy that it will melt 3x3 blocks in front of you. You can charge it so that it will melt farther but this will come at a cost of extra fuel in your inventory.
