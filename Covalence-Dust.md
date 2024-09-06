@@ -33,7 +33,7 @@ Item | Name | Vanilla<br />EMC
 <td rowspan=3><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png?raw=true" alt="Low Covalence Dust" width=32 />40</td>
 </tr>
 <tr height="48px">
-<td> </td>
+<td></td>
 <td></td>
 <td></td>
 </tr>
