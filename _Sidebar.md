@@ -46,7 +46,7 @@
 * [[Nova Cataclysm]]
 * [[Nova Catalyst]]
 * [[Ring of Arcana]]
-* [[Ring of Ignition]]
+* [[Ignition Ring]]
 * [[Soul Stone]]
 * [[Swiftwolf's Rending Gale]]
 * [[Talisman of Repair]]

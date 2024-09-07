@@ -22,60 +22,12 @@ Write pages:
 
 * RM/DM Tools (one page for all DM tools, one page for all RM tools, one page each for morningstar and katar)
 * RM/DM Armor (one page per set)
-* Black Hole Band
-* Body Stone
-* Catalytic Lens
-* Dark Matter
-* Destruction Catalyst
-* Evertide
 * Gem Armor
-* GOED
-* Harvest Goddess Band
-* Iron Band
-* Klen Star
-* Life Stone
-* Mercurial Eye
-* Mind Stone
 * Phil Stone
-* RM
-* Ring of Ignition
-* Soul Stone
-* SWRG
-* Talisman of Repair
-* Volcanite
-* Watch of Flowing Time
-* Zero Ring
 
 Add images to pages:
 
 * RM/DM Tools (one page for all DM tools, one page for all RM tools, one page each for morningstar and katar)
 * RM/DM Armor (one page per set)
-* Alchemical Tome
 * Antimatter Relay
-* Black Hole Band
-* Body Stone
-* Catalytic Lens
-* Dark Matter
-* DM Pedestal
-* Covalence Dust
-* Destruction Catalyst
-* Divining Rod
-* Evertide
 * Gem Armor
-* GOED
-* Harvest Goddess Band
-* Hyperkinetic Lens
-* Iron Band
-* Klein Star
-* Life Stone
-* Mercurial Eye
-* Mind Stone
-* Phil Stone
-* RM
-* Ring of Ignition
-* Soul Stone
-* SWRG
-* Talisman of Repair
-* Volcanite
-* Watch of Flowing Time
-* Zero Ring

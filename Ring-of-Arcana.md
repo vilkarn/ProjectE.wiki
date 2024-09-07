@@ -9,11 +9,11 @@
 </tr>
 <tr>
 <td><img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/arcana_1_on.png?raw=true" alt="Activated Ring of Arcana in Ignition Ring Mode" /></td>
-<td>Activated Ring of Arcana in [[Ignition Ring|Ring of Ignition]] Mode</td>
+<td>Activated Ring of Arcana in [[Ignition Ring]] Mode</td>
 </tr>
 <tr>
 <td><img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/arcana_1.png?raw=true" alt="Disabled Ring of Arcana in Ignition Ring Mode" /></td>
-<td>Disabled Ring of Arcana in [[Ignition Ring|Ring of Ignition]] Mode</td>
+<td>Disabled Ring of Arcana in [[Ignition Ring]] Mode</td>
 </tr>
 <tr>
 <td><img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/arcana_2_on.png?raw=true" alt="Activated Ring of Arcana in Harvest Goddess Band Mode" /></td>
@@ -40,7 +40,7 @@
 <table>
 <tr>
 <td><a href="Zero-Ring"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/zero_off.png?raw=true" alt="Zero Ring" /></a></td>
-<td><a href="Ring-of-Ignition"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/ignition_off.png?raw=true" alt="Ignition Ring" /></a></td>
+<td><a href="Ignition-Ring"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/ignition_off.png?raw=true" alt="Ignition Ring" /></a></td>
 <td><a href="Harvest-Goddess-Band"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/harvest_god_off.png?raw=true" alt="Red Matter" /></a></td>
 </tr>
 <tr>

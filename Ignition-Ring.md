@@ -33,4 +33,4 @@
 
 ## What it does
 
-Once known as the Ring of Ignition, the Ignition Ring is imbued with the power to cast fire into the surrounding area. It will even cause mobs to burst into flames when active (press G to toggle). Use caution though as it will light anything flammable nearby.  Focused fire can be used by pressing R.
+The Ignition Ring is imbued with the power to cast fire into the surrounding area. It will even cause mobs to burst into flames when active (press G to toggle). Use caution though as it will light anything flammable nearby.  Focused fire can be used by pressing R.
