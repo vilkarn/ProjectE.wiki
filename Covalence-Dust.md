@@ -30,7 +30,7 @@ Item | Name | Vanilla<br />EMC
 <td><a href="https://minecraft.wiki/w/Iron_Ingot"><img width=32 src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" /></a></td>
 <td><a href="https://minecraft.wiki/w/Redstone_Dust"><img width=32 src="https://minecraft.wiki/images/Invicon_Redstone.png?26ec3" alt="Redstone Dust" /></a></td>
 <td width="58px"></td>
-<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png?raw=true" alt="Low Covalence Dust" />40</td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png?raw=true" alt="Medium Covalence Dust" />40</td>
 </tr>
 <tr height="48px">
 <td></td>
@@ -49,7 +49,7 @@ Item | Name | Vanilla<br />EMC
 <td><a href="https://minecraft.wiki/w/Diamond"><img width=32 src="https://minecraft.wiki/images/Invicon_Diamond.png?18e8a" alt="Diamond" /></a></td>
 <td><a href="https://minecraft.wiki/w/Coal"><img width=32 src="https://minecraft.wiki/images/Invicon_Coal.png?a5e47" alt="Coal" /></a></td>
 <td width="58px"></td>
-<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png?raw=true" alt="Low Covalence Dust" />40</td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png?raw=true" alt="High Covalence Dust" />40</td>
 </tr>
 <tr height="48px">
 <td> </td>
