@@ -1,4 +1,4 @@
-<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/catalitic_lens.png?raw=true" alt="Catalytic Lens" width=48 />
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/catalitic_lens.png?raw=true" alt="Catalytic Lens" />
 
 **Vanilla EMC = 1,318,510**
 
@@ -6,19 +6,19 @@
 
 <table>
 <tr>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
 </tr>
 <tr>
-<td><a href="Hyperkinetic-Lens"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/hyper_lens.png?raw=true" alt="Hyperkinetic Lens" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="Destruction-Catalyst"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/destruction_catalyst.png?raw=true" alt="Destruction Catalyst" width=32 /></a></td>
+<td><a href="Hyperkinetic-Lens"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/hyper_lens.png?raw=true" alt="Hyperkinetic Lens" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="Destruction-Catalyst"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/destruction_catalyst.png?raw=true" alt="Destruction Catalyst" /></a></td>
 </tr>
 <tr>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
 </tr>
 </table>
 

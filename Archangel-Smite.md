@@ -1,4 +1,4 @@
-<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/archangel_smite.png?raw=true" width=48 />
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/archangel_smite.png?raw=true" alt="Archangel's Smite" />
 
 **Vanilla EMC = 280,648**
 
@@ -6,19 +6,19 @@
 
 <table>
 <tr>
-<td><a href="https://minecraft.wiki/w/Bow"><img src="https://minecraft.wiki/images/Invicon_Bow.png?66f96" alt="Bow" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Feather"><img src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Bow"><img src="https://minecraft.wiki/images/Invicon_Bow.png?66f96" alt="Bow" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Bow"><img width=32 src="https://minecraft.wiki/images/Invicon_Bow.png?66f96" alt="Bow" /></a></td>
+<td><a href="https://minecraft.wiki/w/Feather"><img width=32 src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" /></a></td>
+<td><a href="https://minecraft.wiki/w/Bow"><img width=32 src="https://minecraft.wiki/images/Invicon_Bow.png?66f96" alt="Bow" /></a></td>
 </tr>
 <tr>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="Iron-Band"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/iron_band.png?raw=true" alt="Iron Band" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="Iron-Band"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/iron_band.png?raw=true" alt="Iron Band" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
 </tr>
 <tr>
-<td><a href="https://minecraft.wiki/w/Bow"><img src="https://minecraft.wiki/images/Invicon_Bow.png?66f96" alt="Bow" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Feather"><img src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Bow"><img src="https://minecraft.wiki/images/Invicon_Bow.png?66f96" alt="Bow" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Bow"><img width=32 src="https://minecraft.wiki/images/Invicon_Bow.png?66f96" alt="Bow" /></a></td>
+<td><a href="https://minecraft.wiki/w/Feather"><img width=32 src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" /></a></td>
+<td><a href="https://minecraft.wiki/w/Bow"><img width=32 src="https://minecraft.wiki/images/Invicon_Bow.png?66f96" alt="Bow" /></a></td>
 </tr>
 </table>
 

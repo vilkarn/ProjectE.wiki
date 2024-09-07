@@ -7,19 +7,19 @@
 
 <table>
 <tr>
-<td><a href="https://minecraft.wiki/w/Obsidian"><img src="https://minecraft.wiki/images/Invicon_Obsidian.png?51174" alt="Obsidian" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Bricks"><img src="https://minecraft.wiki/images/Invicon_Bricks.png?2075e" alt="Bricks" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Obsidian"><img src="https://minecraft.wiki/images/Invicon_Obsidian.png?51174" alt="Obsidian" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Obsidian"><img width=32 src="https://minecraft.wiki/images/Invicon_Obsidian.png?51174" alt="Obsidian" /></a></td>
+<td><a href="https://minecraft.wiki/w/Bricks"><img width=32 src="https://minecraft.wiki/images/Invicon_Bricks.png?2075e" alt="Bricks" /></a></td>
+<td><a href="https://minecraft.wiki/w/Obsidian"><img width=32 src="https://minecraft.wiki/images/Invicon_Obsidian.png?51174" alt="Obsidian" /></a></td>
 </tr>
 <tr>
-<td><a href="https://minecraft.wiki/w/Bricks"><img src="https://minecraft.wiki/images/Invicon_Bricks.png?2075e" alt="Bricks" width=32 /></a></td>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Bricks"><img src="https://minecraft.wiki/images/Invicon_Bricks.png?2075e" alt="Bricks" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Bricks"><img width=32 src="https://minecraft.wiki/images/Invicon_Bricks.png?2075e" alt="Bricks" /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
+<td><a href="https://minecraft.wiki/w/Bricks"><img width=32 src="https://minecraft.wiki/images/Invicon_Bricks.png?2075e" alt="Bricks" /></a></td>
 </tr>
 <tr>
-<td><a href="https://minecraft.wiki/w/Bricks"><img src="https://minecraft.wiki/images/Invicon_Bricks.png?2075e" alt="Bricks" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Diamond"><img src="https://minecraft.wiki/images/Invicon_Diamond.png?18e8a" alt="Diamond" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Bricks"><img src="https://minecraft.wiki/images/Invicon_Bricks.png?2075e" alt="Bricks" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Bricks"><img width=32 src="https://minecraft.wiki/images/Invicon_Bricks.png?2075e" alt="Bricks" /></a></td>
+<td><a href="https://minecraft.wiki/w/Diamond"><img width=32 src="https://minecraft.wiki/images/Invicon_Diamond.png?18e8a" alt="Diamond" /></a></td>
+<td><a href="https://minecraft.wiki/w/Bricks"><img width=32 src="https://minecraft.wiki/images/Invicon_Bricks.png?2075e" alt="Bricks" /></a></td>
 </tr>
 </table>
 

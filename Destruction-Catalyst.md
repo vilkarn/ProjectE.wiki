@@ -6,19 +6,19 @@
 
 <table>
 <tr>
-<td><a href="Nova-Catalyst"><img src="Images/nova_catalyst.png" alt="Nova Catalyst" width=32 /></a></td>
+<td><a href="Nova-Catalyst"><img width=32 src="Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
 <td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
-<td><a href="Nova-Catalyst"><img src="Images/nova_catalyst.png" alt="Nova Catalyst" width=32 /></a></td>
+<td><a href="Nova-Catalyst"><img width=32 src="Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
 </tr>
 <tr>
 <td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Flint_and_Steel"><img src="https://minecraft.wiki/images/Invicon_Flint_and_Steel.png?96769" alt="Flint and Steel" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Flint_and_Steel"><img width=32 src="https://minecraft.wiki/images/Invicon_Flint_and_Steel.png?96769" alt="Flint and Steel" /></a></td>
 <td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
 </tr>
 <tr>
-<td><a href="Nova-Catalyst"><img src="Images/nova_catalyst.png" alt="Nova Catalyst" width=32 /></a></td>
+<td><a href="Nova-Catalyst"><img width=32 src="Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
 <td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
-<td><a href="Nova-Catalyst"><img src="Images/nova_catalyst.png" alt="Nova Catalyst" width=32 /></a></td>
+<td><a href="Nova-Catalyst"><img width=32 src="Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
 </tr>
 </table>
 

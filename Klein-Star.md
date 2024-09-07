@@ -11,33 +11,33 @@ Item | Name | Vanilla EMC | Stores up to (EMC)
 
 <table> <!-- Ein Recipe -->
 <tr>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
-<td rowspan=3><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" alt="Klein Star Ein" width=32 /></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" alt="Klein Star Ein" /></td>
 </tr>
 <tr>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Diamond"><img src="https://minecraft.wiki/images/Invicon_Diamond.png?18e8a" alt="Diamond" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td><a href="https://minecraft.wiki/w/Diamond"><img width=32 src="https://minecraft.wiki/images/Invicon_Diamond.png?18e8a" alt="Diamond" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
 </tr>
 <tr>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
 </tr>
 </table>
 
 <table> <!-- Zwei Recipe -->
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" alt="Klein Star Ein" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" alt="Klein Star Ein" width=32 /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" alt="Klein Star Ein" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" alt="Klein Star Ein" /></td>
 <td width="58px"></td>
-<td rowspan=3><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" alt="Klein Star Zwei" width=32 /></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" alt="Klein Star Zwei" /></td>
 </tr>
 <tr height="48px">
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" alt="Klein Star Ein" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" alt="Klein Star Ein" width=32 /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" alt="Klein Star Ein" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_1.png?raw=true" alt="Klein Star Ein" /></td>
 <td></td>
 </tr>
 <tr>
@@ -49,14 +49,14 @@ Item | Name | Vanilla EMC | Stores up to (EMC)
 
 <table> <!-- Drei Recipe -->
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" alt="Klein Star Zwei" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" alt="Klein Star Zwei" width=32 /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" alt="Klein Star Zwei" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" alt="Klein Star Zwei" /></td>
 <td width="58px"></td>
-<td rowspan=3><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" alt="Klein Star Drei" width=32 /></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" alt="Klein Star Drei" /></td>
 </tr>
 <tr height="48px">
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" alt="Klein Star Zwei" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" alt="Klein Star Zwei" width=32 /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" alt="Klein Star Zwei" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_2.png?raw=true" alt="Klein Star Zwei" /></td>
 <td></td>
 </tr>
 <tr>
@@ -68,14 +68,14 @@ Item | Name | Vanilla EMC | Stores up to (EMC)
 
 <table> <!-- Vier Recipe -->
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" alt="Klein Star Drei" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" alt="Klein Star Drei" width=32 /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" alt="Klein Star Drei" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" alt="Klein Star Drei" /></td>
 <td width="58px"></td>
-<td rowspan=3><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" alt="Klein Star Vier" width=32 /></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" alt="Klein Star Vier" /></td>
 </tr>
 <tr height="48px">
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" alt="Klein Star Drei" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" alt="Klein Star Drei" width=32 /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" alt="Klein Star Drei" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_3.png?raw=true" alt="Klein Star Drei" /></td>
 <td></td>
 </tr>
 <tr>
@@ -87,14 +87,14 @@ Item | Name | Vanilla EMC | Stores up to (EMC)
 
 <table> <!-- Sphere Recipe -->
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" alt="Klein Star Vier" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" alt="Klein Star Vier" width=32 /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" alt="Klein Star Vier" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" alt="Klein Star Vier" /></td>
 <td width="58px"></td>
-<td rowspan=3><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" alt="Klein Star Sphere" width=32 /></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" alt="Klein Star Sphere" /></td>
 </tr>
 <tr height="48px">
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" alt="Klein Star Vier" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" alt="Klein Star Vier" width=32 /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" alt="Klein Star Vier" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_4.png?raw=true" alt="Klein Star Vier" /></td>
 <td></td>
 </tr>
 <tr>
@@ -106,14 +106,14 @@ Item | Name | Vanilla EMC | Stores up to (EMC)
 
 <table> <!-- Omega Recipe -->
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" alt="Klein Star Sphere" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" alt="Klein Star Sphere" width=32 /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" alt="Klein Star Sphere" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" alt="Klein Star Sphere" /></td>
 <td width="58px"></td>
-<td rowspan=3><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png?raw=true" alt="Klein Star Omega" width=32 /></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png?raw=true" alt="Klein Star Omega" /></td>
 </tr>
 <tr height="48px">
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" alt="Klein Star Sphere" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" alt="Klein Star Sphere" width=32 /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" alt="Klein Star Sphere" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_5.png?raw=true" alt="Klein Star Sphere" /></td>
 <td></td>
 </tr>
 <tr>

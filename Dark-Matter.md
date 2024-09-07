@@ -1,5 +1,5 @@
 
-<a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=48 /></a>
+<a href="Dark-Matter"><img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a>
 
 **Vanilla EMC = 139,264**
 
@@ -9,18 +9,18 @@
 <tr>
 <td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true"
 alt="Aeternalis Fuel" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
 </tr>
 <tr>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Block_of_Diamond"><img src="https://minecraft.wiki/images/Invicon_Block_of_Diamond.png?57338" alt="Block of Diamond" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="https://minecraft.wiki/w/Block_of_Diamond"><img width=32 src="https://minecraft.wiki/images/Invicon_Block_of_Diamond.png?57338" alt="Block of Diamond" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
 </tr>
 <tr>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
 </tr>
 </table>
 

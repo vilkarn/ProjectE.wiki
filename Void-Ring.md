@@ -15,13 +15,13 @@
 
 <table>
 <tr>
-<td><a href="Black-Hole-Band"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/black_hole_off.png?raw=true" alt="Disabled Black Hole Band" width=32 /></a></td>
-<td><a href="Gem-of-Eternal-Density"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dense_gem_off.png?raw=true" alt="Disabled Gem of Eternal Density" width=32 /></a></td>
+<td><a href="Black-Hole-Band"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/black_hole_off.png?raw=true" alt="Disabled Black Hole Band" /></a></td>
+<td><a href="Gem-of-Eternal-Density"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dense_gem_off.png?raw=true" alt="Disabled Gem of Eternal Density" /></a></td>
 <td width="58px"></td>
 </tr>
 <tr height="48px">
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
 <td></td>
 </tr>
 <tr>

@@ -23,19 +23,19 @@
 
 <table>
 <tr>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Feather"><img src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="https://minecraft.wiki/w/Feather"><img width=32 src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
 </tr>
 <tr>
-<td><a href="https://minecraft.wiki/w/Feather"><img src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" width=32 /></a></td>
-<td><a href="Iron-Band"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/iron_band.png?raw=true" alt="Iron Band" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Feather"><img src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Feather"><img width=32 src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" /></a></td>
+<td><a href="Iron-Band"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/iron_band.png?raw=true" alt="Iron Band" /></a></td>
+<td><a href="https://minecraft.wiki/w/Feather"><img width=32 src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" /></a></td>
 </tr>
 <tr>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Feather"><img src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="https://minecraft.wiki/w/Feather"><img width=32 src="https://minecraft.wiki/images/Invicon_Feather.png?fe49f" alt="Feather" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
 </tr>
 </table>
 

@@ -15,19 +15,19 @@
 
 <table>
 <tr>
-<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img width=32 src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" /></a></td>
+<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img width=32 src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" /></a></td>
+<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img width=32 src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" /></a></td>
 </tr>
 <tr>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Lapis_Lazuli"><img src="https://minecraft.wiki/images/Invicon_Lapis_Lazuli.png?0dc2d" alt="Lapis Lazuli" width=32 /></a></td>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
+<td><a href="https://minecraft.wiki/w/Lapis_Lazuli"><img width=32 src="https://minecraft.wiki/images/Invicon_Lapis_Lazuli.png?0dc2d" alt="Lapis Lazuli" /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
 </tr>
 <tr>
-<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img width=32 src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" /></a></td>
+<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img width=32 src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" /></a></td>
+<td><a href="https://minecraft.wiki/w/Glowstone_Dust"><img width=32 src="https://minecraft.wiki/images/Invicon_Glowstone_Dust.png?ab908" alt="Glowstone Dust" /></a></td>
 </tr>
 </table>
 

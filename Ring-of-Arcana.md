@@ -39,19 +39,19 @@
 
 <table>
 <tr>
-<td><a href="Zero-Ring"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/zero_off.png?raw=true" alt="Zero Ring" width=32 /></a></td>
-<td><a href="Ring-of-Ignition"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/ignition_off.png?raw=true" alt="Ignition Ring" width=32 /></a></td>
-<td><a href="Harvest-Goddess-Band"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/harvest_god_off.png?raw=true" alt="Red Matter" width=32 /></a></td>
+<td><a href="Zero-Ring"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/zero_off.png?raw=true" alt="Zero Ring" /></a></td>
+<td><a href="Ring-of-Ignition"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/ignition_off.png?raw=true" alt="Ignition Ring" /></a></td>
+<td><a href="Harvest-Goddess-Band"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/harvest_god_off.png?raw=true" alt="Red Matter" /></a></td>
 </tr>
 <tr>
-<td><a href="Swiftwolf's-Rending-Gale"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/swrg_off.png?raw=true" alt="Swiftwolf's Rending Gale" width=32 /></a></td>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
+<td><a href="Swiftwolf's-Rending-Gale"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/swrg_off.png?raw=true" alt="Swiftwolf's Rending Gale" /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
 </tr>
 <tr>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
 </tr>
 </table>
 

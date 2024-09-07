@@ -1,4 +1,4 @@
-<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=48 />
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" />
 
 **Vanilla EMC = 466,944**
 
@@ -6,19 +6,19 @@
 
 <table>
 <tr>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
 </tr>
 <tr>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
 </tr>
 <tr>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" width=32 /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
 </tr>
 </table>
 

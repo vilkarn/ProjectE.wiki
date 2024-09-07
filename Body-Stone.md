@@ -1,10 +1,10 @@
 <table>
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_on.png?raw=true" alt="Activated Body Stone" width=48 /></td>
+<td><img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_on.png?raw=true" alt="Activated Body Stone" /></td>
 <td>Activated Body Stone</td>
 </tr>
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_off.png?raw=true" alt="Disabled Body Stone" width=48 /></td>
+<td><img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_off.png?raw=true" alt="Disabled Body Stone" /></td>
 <td>Disabled Body Stone</td>
 </tr>
 </table>
@@ -15,19 +15,19 @@
 
 <table>
 <tr>
-<td><a href="https://minecraft.wiki/w/Sugar"><img src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Sugar"><img src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Sugar"><img src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Sugar"><img width=32 src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" /></a></td>
+<td><a href="https://minecraft.wiki/w/Sugar"><img width=32 src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" /></a></td>
+<td><a href="https://minecraft.wiki/w/Sugar"><img width=32 src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" /></a></td>
 </tr>
 <tr>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Lapis_Lazuli"><img src="https://minecraft.wiki/images/Invicon_Lapis_Lazuli.png?0dc2d" alt="Lapis Lazuli" width=32 /></a></td>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
+<td><a href="https://minecraft.wiki/w/Lapis_Lazuli"><img width=32 src="https://minecraft.wiki/images/Invicon_Lapis_Lazuli.png?0dc2d" alt="Lapis Lazuli" /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
 </tr>
 <tr>
-<td><a href="https://minecraft.wiki/w/Sugar"><img src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Sugar"><img src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Sugar"><img src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Sugar"><img width=32 src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" /></a></td>
+<td><a href="https://minecraft.wiki/w/Sugar"><img width=32 src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" /></a></td>
+<td><a href="https://minecraft.wiki/w/Sugar"><img width=32 src="https://minecraft.wiki/images/Invicon_Sugar.png?2d377" alt="Sugar" /></a></td>
 </tr>
 </table>
 

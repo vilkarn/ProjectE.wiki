@@ -6,19 +6,19 @@
 
 <table>
 <tr>
-<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img width=32 src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" /></a></td>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img width=32 src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" /></a></td>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img width=32 src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" /></a></td>
 </tr>
 <tr>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" width=32 /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
+<td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
 </tr>
 <tr>
-<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img width=32 src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" /></a></td>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img width=32 src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" /></a></td>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img width=32 src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" /></a></td>
 </tr>
 </table>
 

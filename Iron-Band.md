@@ -1,4 +1,4 @@
-<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/iron_band.png?raw=true" alt="Iron Band" width=48 />
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/iron_band.png?raw=true" alt="Iron Band" />
 
 **Vanilla EMC = 2,112**
 
@@ -6,19 +6,19 @@
 
 <table>
 <tr>
-<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img width=32 src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" /></a></td>
+<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img width=32 src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" /></a></td>
+<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img width=32 src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" /></a></td>
 </tr>
 <tr>
-<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img width=32 src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" /></a></td>
+<td><a href="https://minecraft.wiki/w/Lava_Bucket"><img width=32 src="https://minecraft.wiki/images/Invicon_Lava_Bucket.png?f0734" alt="Lava Bucket" /></a></td>
+<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img width=32 src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" /></a></td>
 </tr>
 <tr>
-<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" width=32 /></a></td>
-<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img width=32 src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" /></a></td>
+<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img width=32 src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" /></a></td>
+<td><a href="https://minecraft.wiki/w/Iron_Ingot"><img width=32 src="https://minecraft.wiki/images/Invicon_Iron_Ingot.png?ea489" alt="Iron Ingot" /></a></td>
 </tr>
 </table>
 

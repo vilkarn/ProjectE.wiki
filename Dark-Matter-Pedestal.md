@@ -1,4 +1,4 @@
-<img src="Images/pedestal.png" alt="Dark Matter Pedestal" width=48 />
+<img width=48 src="Images/pedestal.png" alt="Dark Matter Pedestal" />
 
 **Vanilla EMC = 4,653,056**
 
@@ -6,19 +6,19 @@
 
 <table>
 <tr>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
-<td><a href="Matter-Blocks"><img src="Images/dm_block.png" alt="Dark Matter Block" width=32 /></a></td>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
 </tr>
 <tr>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
-<td><a href="Matter-Blocks"><img src="Images/dm_block.png" alt="Dark Matter Block" width=32 /></a></td>
-<td><a href="Red-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" width=32 /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td><a href="Red-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></a></td>
 </tr>
 <tr>
-<td><a href="Matter-Blocks"><img src="Images/dm_block.png" alt="Dark Matter Block" width=32 /></a></td>
-<td><a href="Matter-Blocks"><img src="Images/dm_block.png" alt="Dark Matter Block" width=32 /></a></td>
-<td><a href="Matter-Blocks"><img src="Images/dm_block.png" alt="Dark Matter Block" width=32 /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
 </tr>
 </table>
 

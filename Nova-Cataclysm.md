@@ -1,4 +1,4 @@
-<img src="Images/nova_cataclysm.png" alt="Nova Cataclysm" width=48 />
+<img width=48 src="Images/nova_cataclysm.png" alt="Nova Cataclysm" />
 
 **Vanilla EMC = 4,849**
 
@@ -6,10 +6,10 @@
 
 <table>
 <tr>
-<td><a href="Nova-Catalyst"><img src="Images/nova_catalyst.png" alt="Nova Catalyst" width=32 /></a></td>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" width=32 /></a></td>
+<td><a href="Nova-Catalyst"><img width=32 src="Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
 <td width="58px"></td>
-<td rowspan=3><img src="Images/nova_cataclysm.png" alt="Nova Catalyst" width=32 />2</td>
+<td rowspan=3><img width=32 src="Images/nova_cataclysm.png" alt="Nova Catalyst" />2</td>
 </tr>
 <tr height="48px">
 <td> </td>
