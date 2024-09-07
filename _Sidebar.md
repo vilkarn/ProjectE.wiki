@@ -28,7 +28,7 @@
 * [[Gem Armor]]
 
 #### [[Magic Items|Item Matrix]]
-* [[Archangel Smite]]
+* [[Archangel's Smite]]
 * [[Black Hole Band]]
 * [[Body Stone]]
 * [[Catalytic Lens]]
