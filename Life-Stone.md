@@ -9,7 +9,7 @@
 </tr>
 </table>
 
-**Vanilla EMC = **
+**Vanilla EMC = 1,871,898**
 
 ## Crafting Recipe
 
