@@ -1,11 +1,3 @@
-![](https://i.imgur.com/MLGhE4r.png)
-
-**Vanilla EMC Values**
-
-Helmet | Chestplate | Leggings | Boots
-|:-:|:-:|:-:|:-:|
-696,320 | 1,114,112 | 974,848 | 557,056
-
 Item | Name | Vanilla<br />EMC
 -----|------|----:
 <img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/head.png?raw=true"  alt="Dark Matter Helmet"     /> | Dark Matter Helmet     |   696,320
