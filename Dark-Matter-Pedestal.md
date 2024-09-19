@@ -30,7 +30,7 @@ To begin, place the Pedestal down and right click it while crouching. This will 
 
 Item                         | Function (Cooldowns configurable)
 ---------------------------- |----------------------------------
-[[Archangel's Smite]]          | Occasionally, shoots several homing arrows at nearby mobs.
+[[Archangel's Smite]]        | Occasionally, shoots several homing arrows at nearby mobs.
 [[Black Hole Band]]          | Sucks nearby items towards the pedestal and places them in adjacent inventories.
 [[Body Stone]]               | Restores nearby players' hunger
 [[Evertide Amulet]]          | Keeps the world constantly raining
