@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td><a href="https://minecraft.wiki/w/Wool"><img width=32 src="https://minecraft.wiki/images/Invicon_White_Wool.png?be7e1" alt="Wool" /></a></td>
-<td><a href="Alchemical-Chest"><img width=32 src="Images/alchemical_chest.png" alt="Alchemical Chest" /></a></td>
+<td><a href="Alchemical-Chest"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/alchemical_chest.png" alt="Alchemical Chest" /></a></td>
 <td><a href="https://minecraft.wiki/w/Wool"><img width=32 src="https://minecraft.wiki/images/Invicon_White_Wool.png?be7e1" alt="Wool" /></a></td>
 </tr>
 <tr>

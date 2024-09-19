@@ -1,4 +1,4 @@
-<img width=48 src="Images/transmutation_table.png" alt="Transmutation Table">
+<img width=48 src="https://github.com/vilkarn/ProjectE/wiki/Images/transmutation_table.png" alt="Transmutation Table">
 
 **Vanilla EMC = 260**
 

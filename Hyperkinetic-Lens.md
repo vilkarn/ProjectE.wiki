@@ -12,7 +12,7 @@
 </tr>
 <tr>
 <td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
-<td><a href="Nova-Catalyst"><img width=32 src="Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
+<td><a href="Nova-Catalyst"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
 <td><a href="Dark-Matter"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></a></td>
 </tr>
 <tr>

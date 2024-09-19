@@ -6,9 +6,9 @@
 
 <table>
 <tr>
-<td><a href="Nova-Catalyst"><img width=32 src="Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
+<td><a href="Nova-Catalyst"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
 <td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
-<td><a href="Nova-Catalyst"><img width=32 src="Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
+<td><a href="Nova-Catalyst"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
 </tr>
 <tr>
 <td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
@@ -16,9 +16,9 @@
 <td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
 </tr>
 <tr>
-<td><a href="Nova-Catalyst"><img width=32 src="Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
+<td><a href="Nova-Catalyst"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
 <td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" width=32 /></a></td>
-<td><a href="Nova-Catalyst"><img width=32 src="Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
+<td><a href="Nova-Catalyst"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/nova_catalyst.png" alt="Nova Catalyst" /></a></td>
 </tr>
 </table>
 

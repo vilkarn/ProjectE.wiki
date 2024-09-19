@@ -1,26 +1,26 @@
 Item | Name | Vanilla EMC
 -----|------|-----------:
-<img width=48 src="Images/dm_furnace.png" alt="Dark Matter Furnace" /> | Dark Matter Furnace |  4,456,456
-<img width=48 src="Images/rm_furnace.png" alt="Red Matter Furnace" />  | Red Matter Furnace  | 10,059,784
+<img width=48 src="https://github.com/vilkarn/ProjectE/wiki/Images/dm_furnace.png" alt="Dark Matter Furnace" /> | Dark Matter Furnace |  4,456,456
+<img width=48 src="https://github.com/vilkarn/ProjectE/wiki/Images/rm_furnace.png" alt="Red Matter Furnace" />  | Red Matter Furnace  | 10,059,784
 
 ## Crafting Recipes
 
 <table>
 <tr>
-<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
-<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
-<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
-<td rowspan=3><img width=32 src="Images/dm_furnace.png" alt="Dark Matter Furnace" /></td>
+<td><a href="Matter-Blocks"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td rowspan=3><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/dm_furnace.png" alt="Dark Matter Furnace" /></td>
 </tr>
 <tr>
-<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/dm_block.png" alt="Dark Matter Block" /></a></td>
 <td><a href="https://minecraft.wiki/w/Furnace"><img width=32 src="https://minecraft.wiki/images/Invicon_Furnace.png?b2881" alt="Furnace" /></a></td>
-<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/dm_block.png" alt="Dark Matter Block" /></a></td>
 </tr>
 <tr>
-<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
-<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
-<td><a href="Matter-Blocks"><img width=32 src="Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/dm_block.png" alt="Dark Matter Block" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/dm_block.png" alt="Dark Matter Block" /></a></td>
 </tr>
 </table>
 
@@ -29,17 +29,17 @@ Item | Name | Vanilla EMC
 <td></td>
 <td></td>
 <td></td>
-<td rowspan=3><img width=32 src="Images/rm_furnace.png" alt="Red Matter Furnace" /></td>
+<td rowspan=3><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/rm_furnace.png" alt="Red Matter Furnace" /></td>
 </tr>
 <tr>
 <td></td>
-<td><a href="Matter-Blocks"><img width=32 src="Images/rm_block.png" alt="Red Matter Block" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/rm_block.png" alt="Red Matter Block" /></a></td>
 <td></td>
 </tr>
 <tr>
-<td><a href="Matter-Blocks"><img width=32 src="Images/rm_block.png" alt="Red Matter Block" /></a></td>
-<td><img width=32 src="Images/dm_furnace.png" alt="Dark Matter Furnace" /></td>
-<td><a href="Matter-Blocks"><img width=32 src="Images/rm_block.png" alt="Red Matter Block" /></a></td>
+<td><a href="Matter-Blocks"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/rm_block.png" alt="Red Matter Block" /></a></td>
+<td><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/dm_furnace.png" alt="Dark Matter Furnace" /></td>
+<td><a href="Matter-Blocks"><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/rm_block.png" alt="Red Matter Block" /></a></td>
 </tr>
 </table>
 
