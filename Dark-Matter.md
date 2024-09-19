@@ -26,4 +26,4 @@ alt="Aeternalis Fuel" width=32 /></a></td>
 
 ## What it does
 
-Harnessing the power of [[Alchemical Fuels]] to condense a [Block of Diamonds](https://minecraft.wiki/w/Block_of_Diamond) into Dark Matter opens new possibilties for tools, weapons, and armor.
+Harnessing the power of [[Alchemical Fuels]] to condense a [Block of Diamonds](https://minecraft.wiki/w/Block_of_Diamond) into Dark Matter opens new possibilities for tools, weapons, and armor.
