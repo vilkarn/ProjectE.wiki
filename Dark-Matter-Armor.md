@@ -6,13 +6,90 @@ Helmet | Chestplate | Leggings | Boots
 |:-:|:-:|:-:|:-:|
 696,320 | 1,114,112 | 974,848 | 557,056
 
+Item | Name | Vanilla<br />EMC
+-----|------|----:
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/head.png?raw=true"  alt="Dark Matter Helmet"     /> | Dark Matter Helmet     |   696,320
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/chest.png?raw=true" alt="Dark Matter Chestplate" /> | Dark Matter Chestplate | 1,114,112
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/legs.png?raw=true"  alt="Dark Matter Leggings"   /> | Dark Matter Leggings   |   974,848
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/feet.png?raw=true"  alt="Dark Matter Boots"      /> | Dark Matter Boots      |   557,056
+
 ### Crafting Recipes
 
-<details><summary>Click to show</summary>
+<table>
+<tr height="48px">
+<td></td>
+<td></td>
+<td></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/head.png?raw=true" alt="Dark Matter Helmet" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+</tr>
+</table>
 
-![](https://i.imgur.com/Sd4nSFp.png) ![](https://i.imgur.com/125tPGL.png)
-![](https://i.imgur.com/V1zaNan.png) ![](https://i.imgur.com/hPPl7pD.png)
-</details>
+<table>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/chest.png?raw=true" alt="Dark Matter Chestplate" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/legs.png?raw=true" alt="Dark Matter Leggings" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+</tr>
+</table>
+
+<table>
+<tr height="48px">
+<td></td>
+<td width="58px"></td>
+<td></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/feet.png?raw=true" alt="Dark Matter Boots" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/dark.png?raw=true" alt="Dark Matter" /></td>
+</tr>
+</table>
 
 ## What it does
 
